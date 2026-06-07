@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Ghaith Wael</title>
+  <link rel="stylesheet" href="../css/main.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body class="page-contact">
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <a href="../index.html">
+        <div class="logo-placeholder">
+          <span class="logo-sn">SN</span>
+          <span class="logo-text">Sera Nova Arts</span>
+        </div>
+      </a>
+    </div>
+    <div class="nav-toggle" id="navToggle"><span></span><span></span><span></span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="portfolio.html">Portfolio</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html" class="active nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="section-label">Get In Touch</span>
+      <h1>Let's <em>Talk</em></h1>
+      <p>Have a project in mind? Want to collaborate? Or just want to say hello — my inbox is always open.</p>
+    </div>
+  </header>
+
+  <section class="contact-section section">
+    <div class="container contact-layout">
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info">
+        <div class="contact-info-block">
+          <span class="section-label">Direct Contact</span>
+          <a href="mailto:ghaithwael2005@gmail.com" class="contact-email">
+            ghaithwael2005@gmail.com
+          </a>
+        </div>
+
+        <div class="contact-info-block">
+          <span class="section-label">Find Me Online</span>
+          <div class="social-links">
+            <a href="#" class="social-link">
+              <span class="sl-platform">Instagram</span>
+              <span class="sl-handle">@ghaith_wael</span>
+              <span class="sl-arrow">↗</span>
+            </a>
+            <a href="#" class="social-link">
+              <span class="sl-platform">LinkedIn</span>
+              <span class="sl-handle">Ghaith Wael</span>
+              <span class="sl-arrow">↗</span>
+            </a>
+            <a href="#" class="social-link">
+              <span class="sl-platform">GitHub</span>
+              <span class="sl-handle">ghaith-wael</span>
+              <span class="sl-arrow">↗</span>
+            </a>
+            <a href="#" class="social-link">
+              <span class="sl-platform">Behance</span>
+              <span class="sl-handle">Ghaith Wael</span>
+              <span class="sl-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-info-block">
+          <span class="section-label">Response Time</span>
+          <p class="response-note">I typically respond within <strong>24–48 hours</strong>. For urgent projects, mention it in your message.</p>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="contact-form-wrap">
+       <form
+  class="contact-form"
+  id="contactForm"
+  action="https://formspree.io/f/mykaejaj"
+  method="POST"
+>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">— Select a service —</option>
+              <option value="design">Creative Design & Branding</option>
+              <option value="uiux">UI / UX Design</option>
+              <option value="dev">Full Stack Development</option>
+              <option value="video">Video Editing & Reels</option>
+              <option value="agency">Full Agency Partnership</option>
+              <option value="other">Other / Just Saying Hi</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Project Budget (USD)</label>
+            <select id="budget" name="budget">
+              <option value="">— Select a range —</option>
+              <option value="under500">Under $500</option>
+              <option value="500-1500">$500 – $1,500</option>
+              <option value="1500-5000">$1,500 – $5,000</option>
+              <option value="5000+">$5,000+</option>
+            </select>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="message">Tell Me About Your Project</label>
+            <textarea id="message" name="message" rows="6" placeholder="Describe your project, goals, timeline, or anything else you'd like me to know..." required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn-primary">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="form-note">✦ Your information is kept private and never shared.</p>
+          </div>
+
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <span class="success-icon">✦</span>
+            <p>Message sent! I'll get back to you within 24–48 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Ghaith Wael</p>
+        <p class="footer-sub">CEO & Creative Director, Sera Nova Arts</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="services.html">Services</a>
+        <a href="blog.html">Blog</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="#">IG</a><a href="#">LI</a><a href="#">GH</a><a href="#">BE</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Ghaith Wael · Sera Nova Arts. All rights reserved.</p>
+      <p class="footer-credit">Designed & Built with passion.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>
